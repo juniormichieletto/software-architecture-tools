@@ -60,6 +60,7 @@ Sometimes I need for a specific tool that I don't remember the url/name and this
 | Draw io | Draw a lot of type of things, diagrams, url, flows,etc | https://draw.io |
 | Hava.io | Automated cloud infrastructure diagramming for AWS, Azure, and GCP. | https://www.hava.io/ |
 | Open APM | Draw and choose the better tools to monitor performance, logs, security etc | https://openapm.io/landscape |
+| AIDrawTool | Browser-based engineering diagramming studio (Crow's Foot/Chen ER from local MySQL DDL, UML, DFD, architecture); free watermarked PNGs, Pro for SVG/Draw.io | https://aidrawtool.com/ |
 
 ## AI Architecture Tools
 
