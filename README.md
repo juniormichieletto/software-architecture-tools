@@ -179,6 +179,7 @@ Sometimes I need for a specific tool that I don't remember the url/name and this
 
 | Name | Description | URL |
 |------|-------------|-----|
+| Anriku Patterns (Atom feed) | Engineering notes on sizing connection pools and setting Cloud Run instance limits to stay within PostgreSQL's connection budget. | https://anriku.com/en/patterns/feed.xml |
 | ByteByteGo Newsletter | Visual breakdowns of how large-scale systems work. | https://blog.bytebytego.com/ |
 | Netflix Tech Blog | Insights into cloud-native, microservices, and observability at scale. | https://netflixtechblog.com/ |
 | Quastor Newsletter | Summaries of engineering blog posts from big tech companies. | https://www.quastor.org/ |
