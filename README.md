@@ -130,6 +130,7 @@ Sometimes I need for a specific tool that I don't remember the url/name and this
 |------|-------------|-----|
 | IcePanel | Model your software architecture using the C4 model and keep it in sync with your code. | https://icepanel.io/ |
 | Structurizr | A set of tools to create software architecture diagrams based on the C4 model. | https://structurizr.com/ |
+| UXXU | Visual C4 modelling with shared architecture elements reused across connected diagrams. | https://uxxu.io/ |
 
 ## Architecture Discovery & Modernization
 
