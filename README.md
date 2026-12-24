@@ -135,6 +135,7 @@ Sometimes I need for a specific tool that I don't remember the url/name and this
 
 | Name | Description | URL |
 |------|-------------|-----|
+| GitGraph | Free, open-source browser studio that turns any GitHub repo, local folder, or branch diff into an interactive architecture diagram with live Mermaid v13 and Shiki code inspection. | https://gitgraph-studio.vercel.app |
 | Inno.navi | Uses reverse engineering to automatically generate architecture diagrams from code. | https://inno-navi.com/ |
 | vFunction | AI-driven platform for analyzing monoliths and refactoring them into microservices. | https://vfunction.com/ |
 
