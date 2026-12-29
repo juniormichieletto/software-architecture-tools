@@ -76,8 +76,9 @@ Sometimes I need for a specific tool that I don't remember the url/name and this
 
 | Name | Description | URL |
 |------|-------------|-----|
+| Awesome Agents (Kyrolabs) | Curated list of AI agents, frameworks, and tools. | https://github.com/kyrolabs/awesome-agents |
 | Awesome AI Agents (e2b) | The most comprehensive list of AI agents, frameworks, and resources. | https://github.com/e2b-dev/awesome-ai-agents |
-| Awesome AI Agents (Wally) | A curated list of autonomous agents and frameworks. | https://github.com/Wally869/awesome-ai-agents |
+| Awesome LLM Apps | Collection of 100+ free, open-source AI agents, agent skills, and RAG apps. | https://github.com/Shubhamsaboo/awesome-llm-apps |
 | GenAI Agents | A collection of advanced agentic patterns and implementations (ReAct, Plan-and-Execute). | https://github.com/NirDiamant/GenAI_Agents |
 
 ## Top AI Agent Frameworks & Orchestration
