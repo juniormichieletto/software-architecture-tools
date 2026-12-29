@@ -42,7 +42,7 @@ Sometimes I need for a specific tool that I don't remember the url/name and this
 | Excalidraw | Free virtual collaborative whiteboard tool that lets you easily sketch diagrams that have a hand-drawn feel to them | https://excalidraw.com/ |
 | Lucidchart | Online Diagramming tool, also can be used as whiteboard and much more | https://www.lucidchart.com/ |
 | Miro | Online collaborative whiteboard to brainstorming and much more | https://miro.com/ |
-| Sketchboard Me | Online collaborative whiteboard with a large set of icons to help draw professionals funny diagrams | https://sketchboard.me |
+| Sketchboard Me | Online collaborative whiteboard with a large set of icons to help draw professionals funny diagrams | https://sketchboard.me/home |
 | Walling | Online collaborative whiteboard to note and organize ideas | https://walling.app |
 | Witeboard | Online collaborative whiteboard simple and efficient to freehand | https://witeboard.com |
 
@@ -57,7 +57,7 @@ Sometimes I need for a specific tool that I don't remember the url/name and this
 | Cloud Maker | Design AWS, Azure or GCP Diagrams | https://cloudmaker.ai |
 | Cloudcraft | Design or connect AWS Diagrams | https://cloudcraft.co |
 | Db Diagram | A free, simple tool to draw ER diagrams by just writing code. | https://dbdiagram.io |
-| Draw io | Draw a lot of type of things, diagrams, url, flows,etc | https://draw.io |
+| Draw io | Draw a lot of type of things, diagrams, url, flows,etc | https://app.diagrams.net/ |
 | Hava.io | Automated cloud infrastructure diagramming for AWS, Azure, and GCP. | https://www.hava.io/ |
 | Open APM | Draw and choose the better tools to monitor performance, logs, security etc | https://openapm.io/landscape |
 
@@ -68,7 +68,6 @@ Sometimes I need for a specific tool that I don't remember the url/name and this
 | Cloudviz.io | AI-powered AWS auto-discovery and "As-Built" documentation. | https://cloudviz.io/ |
 | Eraser.io | AI-powered diagramming (DiagramGPT) that converts text/code into editable visuals. | https://www.eraser.io/ |
 | Taskade AI | AI agents that can generate architecture diagrams, project roadmaps, and design critiques. | https://www.taskade.com/ |
-| Terrastruct | Specialized for complex systems with AI-assisted layout and multi-layered diagrams. | https://terrastruct.com/ |
 | Visual Paradigm AI | Generates C4 Model diagrams (all 4 levels) from natural language prompts. | https://www.visual-paradigm.com/ |
 
 ## Awesome AI Agent Lists
@@ -91,7 +90,7 @@ Sometimes I need for a specific tool that I don't remember the url/name and this
 | AutoGen | Microsoft's framework for building conversational multi-agent systems. | https://github.com/microsoft/autogen |
 | CrewAI | Role-based agent collaboration framework, ideal for simulating team workflows. | https://github.com/crewAIInc/crewAI |
 | LangChain | The industry standard for LLM orchestration, agents, and RAG. | https://github.com/langchain-ai/langchain |
-| MetaGPT | Multi-agent framework that simulates a software company (PM, Dev, QA, etc.). | https://github.com/geekan/MetaGPT |
+| MetaGPT | Multi-agent framework that simulates a software company (PM, Dev, QA, etc.). | https://github.com/FoundationAgents/MetaGPT |
 | PydanticAI | A production-grade, type-safe agent framework built by the Pydantic team. | https://github.com/pydantic/pydantic-ai |
 
 ## AI Coding & Developer Agents
@@ -100,10 +99,10 @@ Sometimes I need for a specific tool that I don't remember the url/name and this
 
 | Name | Description | URL |
 |------|-------------|-----|
-| Aider | A terminal-based pair programmer that allows you to edit code using natural language. | https://github.com/paul-gauthier/aider |
+| Aider | A terminal-based pair programmer that allows you to edit code using natural language. | https://github.com/Aider-AI/aider |
 | Claude Code | Anthropic's official CLI agent for researching, coding, and testing in the terminal. | https://github.com/anthropics/claude-code |
 | Gemini CLI | Google's official agent for terminal-based assistance and code generation. | https://github.com/google-gemini/gemini-cli |
-| OpenHands | (Formerly OpenDevin) An open-source autonomous software engineer for complex dev tasks. | https://github.com/All-Hands-AI/OpenHands |
+| OpenHands | (Formerly OpenDevin) An open-source autonomous software engineer for complex dev tasks. | https://github.com/OpenHands/OpenHands |
 
 ## Model Context Protocol (MCP)
 
@@ -120,9 +119,9 @@ Sometimes I need for a specific tool that I don't remember the url/name and this
 |------|-------------|-----|
 | D2 | Modern declarative language that turns text into diagrams. | https://d2lang.com/ |
 | Diagrams | Diagrams as Code (Python), to help maintaining and generate images using CI | https://github.com/mingrammer/diagrams |
+| karasu | Text-based DSL that models a system's logical, physical, and organizational structure in one language; C4-inspired with drill-down navigation. | https://github.com/kompiro/karasu |
 | Mermaid | JavaScript based diagramming and charting tool that renders Markdown-inspired text definitions. | https://mermaid.js.org/ |
 | PlantUML | Open-source tool allowing users to create diagrams from a plain text language. | https://plantuml.com/ |
-| karasu | Text-based DSL that models a system's logical, physical, and organizational structure in one language; C4-inspired with drill-down navigation. | https://github.com/kompiro/karasu |
 
 ## C4 Model Tools
 
@@ -143,7 +142,7 @@ Sometimes I need for a specific tool that I don't remember the url/name and this
 
 | Name | Description | URL |
 |------|-------------|-----|
-| JS Sequence Diagrams | Design various type of sequence diagrams | https://bramp.github.io/js-sequence-diagrams |
+| JS Sequence Diagrams | Design various type of sequence diagrams | https://bramp.net/js-sequence-diagrams/ |
 | Sequencediagram org | Design various type of sequence diagrams | https://sequencediagram.org |
 | WebSequence Diagrams | Design various type of sequence diagrams | https://www.websequencediagrams.com |
 
@@ -183,8 +182,8 @@ Sometimes I need for a specific tool that I don't remember the url/name and this
 | ByteByteGo Newsletter | Visual breakdowns of how large-scale systems work. | https://blog.bytebytego.com/ |
 | Netflix Tech Blog | Insights into cloud-native, microservices, and observability at scale. | https://netflixtechblog.com/ |
 | Quastor Newsletter | Summaries of engineering blog posts from big tech companies. | https://www.quastor.org/ |
-| Stripe Engineering | High-quality articles on API design and reliable infrastructure. | https://stripe.com/blog/engineering |
-| Uber Engineering | Deep dives into networking, data management, and mobile architecture. | https://www.uber.com/en-US/blog/engineering/ |
+| Stripe Engineering | High-quality articles on API design and reliable infrastructure. | https://stripe.dev/blog/topic/engineering |
+| Uber Engineering | Deep dives into networking, data management, and mobile architecture. | https://www.uber.com/us/en/blog/engineering/ |
 
 ## Other Resources
 
@@ -192,7 +191,7 @@ Sometimes I need for a specific tool that I don't remember the url/name and this
 |------|-------------|-----|
 | Awesome Generative AI | A curated list of modern Generative Artificial Intelligence (AI) projects and services | https://github.com/steven2358/awesome-generative-ai |
 | Awesome GO | A curated list of awesome Go frameworks, libraries, and software. | https://awesome-go.com/ |
-| Awesome Http benchmarks | A list of Awesome tools, frameworks and related for HTTP benchmarks | https://github.com/denji/awesome-http-benchmark |
+| Awesome Http benchmarks | A list of Awesome tools, frameworks and related for HTTP benchmarks | https://github.com/denji/awesome-perf-testing |
 | Awesome Microservices | A list of Microservice Architecture related principles and technologies | https://github.com/mfornos/awesome-microservices |
 | Awesome nodejs | A list of Awesome tools, frameworks and related for nodeJS | https://github.com/sindresorhus/awesome-nodejs |
 | Awesome Rust | A curated list of awesome Rust frameworks, libraries and software. | https://awesome-rust.com/ |
