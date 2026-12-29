@@ -1,5 +1,6 @@
 (() => {
   const README_URL = './README.md';
+  const THEME_STORAGE_KEY = 'sat-theme';
   const AVATAR_TONES = ['cobalt', 'slate', 'teal', 'indigo', 'sky'];
   const SKIP_SECTIONS = new Set(['table of contents']);
 
@@ -22,7 +23,74 @@
     directory: document.getElementById('directory'),
     viewGridBtn: document.getElementById('view-grid-btn'),
     viewTableBtn: document.getElementById('view-table-btn'),
+    themeToggleBtn: document.getElementById('theme-toggle-btn'),
   };
+
+  function getSavedTheme() {
+    try {
+      const value = localStorage.getItem(THEME_STORAGE_KEY);
+      return value === 'light' || value === 'dark' ? value : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function detectSystemTheme() {
+    try {
+      if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+        return 'light';
+      }
+      if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        return 'dark';
+      }
+    } catch {
+      // Fallback to dark when host preference cannot be obtained
+    }
+    return 'dark';
+  }
+
+  function applyTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.documentElement.style.colorScheme = theme;
+    if (els.themeToggleBtn) {
+      const next = theme === 'dark' ? 'light' : 'dark';
+      const label = `Switch to ${next} theme`;
+      els.themeToggleBtn.setAttribute('aria-label', label);
+      els.themeToggleBtn.setAttribute('title', label);
+    }
+  }
+
+  function initTheme() {
+    const initial = getSavedTheme() || detectSystemTheme();
+    applyTheme(initial);
+
+    if (els.themeToggleBtn) {
+      els.themeToggleBtn.addEventListener('click', () => {
+        const current = document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
+        const next = current === 'dark' ? 'light' : 'dark';
+        try {
+          localStorage.setItem(THEME_STORAGE_KEY, next);
+        } catch {
+          // Ignore storage restrictions
+        }
+        applyTheme(next);
+      });
+    }
+
+    if (window.matchMedia) {
+      const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+      const lightQuery = window.matchMedia('(prefers-color-scheme: light)');
+      const handleSystemChange = () => {
+        if (!getSavedTheme()) {
+          applyTheme(detectSystemTheme());
+        }
+      };
+      if (darkQuery.addEventListener) {
+        darkQuery.addEventListener('change', handleSystemChange);
+        lightQuery.addEventListener('change', handleSystemChange);
+      }
+    }
+  }
 
   function slugify(text) {
     return text
@@ -414,6 +482,7 @@
   }
 
   async function init() {
+    initTheme();
     bindEvents();
 
     try {

@@ -3,8 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
   <title>Software Architecture Tools — Curated Index</title>
   <meta name="description" content="Curated list of free, browser-based tools, diagrams, AI agent frameworks, and resources for software architecture and design. Powered live by README.md.">
+  <script>
+    (function () {
+      var STORAGE_KEY = 'sat-theme';
+      var theme = 'dark';
+      try {
+        var saved = localStorage.getItem(STORAGE_KEY);
+        if (saved === 'light' || saved === 'dark') {
+          theme = saved;
+        } else if (window.matchMedia) {
+          if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+            theme = 'light';
+          } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            theme = 'dark';
+          }
+        }
+      } catch (e) {
+        theme = 'dark';
+      }
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.style.colorScheme = theme;
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -46,6 +69,15 @@
       <nav class="topbar-nav" aria-label="Repository links">
         <a class="nav-link" href="./README.md" target="_blank" rel="noopener noreferrer">README.md</a>
         <a class="nav-link" href="./CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contribute</a>
+        <button id="theme-toggle-btn" class="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
         <a class="nav-link nav-link--primary" href="https://github.com/juniormichieletto/software-architecture-tools" target="_blank" rel="noopener noreferrer">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.98 10.98 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5z"></path>
@@ -77,24 +109,24 @@
 
         <div class="hero-schematic" aria-hidden="true">
           <svg viewBox="0 0 280 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="18" y="20" width="84" height="44" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
-            <rect x="30" y="34" width="38" height="6" rx="3" fill="#0F172A"/>
-            <rect x="30" y="45" width="54" height="5" rx="2.5" fill="#94A3B8"/>
+            <rect class="sch-node" x="18" y="20" width="84" height="44" rx="8" stroke-width="1.5"/>
+            <rect class="sch-bar-ink" x="30" y="34" width="38" height="6" rx="3"/>
+            <rect class="sch-bar-muted" x="30" y="45" width="54" height="5" rx="2.5"/>
 
-            <rect x="178" y="20" width="84" height="44" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
-            <rect x="190" y="34" width="44" height="6" rx="3" fill="#2563EB"/>
-            <rect x="190" y="45" width="52" height="5" rx="2.5" fill="#94A3B8"/>
+            <rect class="sch-node" x="178" y="20" width="84" height="44" rx="8" stroke-width="1.5"/>
+            <rect class="sch-bar-accent" x="190" y="34" width="44" height="6" rx="3"/>
+            <rect class="sch-bar-muted" x="190" y="45" width="52" height="5" rx="2.5"/>
 
-            <rect x="98" y="96" width="84" height="44" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
-            <rect x="110" y="110" width="52" height="6" rx="3" fill="#1D4ED8"/>
-            <rect x="110" y="121" width="36" height="5" rx="2.5" fill="#60A5FA"/>
+            <rect class="sch-node-accent" x="98" y="96" width="84" height="44" rx="8" stroke-width="1.5"/>
+            <rect class="sch-bar-accent-strong" x="110" y="110" width="52" height="6" rx="3"/>
+            <rect class="sch-bar-accent-soft" x="110" y="121" width="36" height="5" rx="2.5"/>
 
-            <path d="M102 42H178" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="4 4"/>
-            <path d="M60 64V80C60 88.8366 67.1634 96 76 96H98" stroke="#2563EB" stroke-width="1.5"/>
-            <path d="M220 64V80C220 88.8366 212.837 96 204 96H182" stroke="#64748B" stroke-width="1.5"/>
-            <circle cx="102" cy="42" r="3" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
-            <circle cx="178" cy="42" r="3" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
-            <circle cx="140" cy="96" r="3.5" fill="#2563EB"/>
+            <path class="sch-line-muted" d="M102 42H178" stroke-width="1.4" stroke-dasharray="4 4"/>
+            <path class="sch-line-accent" d="M60 64V80C60 88.8366 67.1634 96 76 96H98" stroke-width="1.5"/>
+            <path class="sch-line-muted" d="M220 64V80C220 88.8366 212.837 96 204 96H182" stroke-width="1.5"/>
+            <circle class="sch-dot" cx="102" cy="42" r="3" stroke-width="1.5"/>
+            <circle class="sch-dot-accent" cx="178" cy="42" r="3" stroke-width="1.5"/>
+            <circle class="sch-dot-solid" cx="140" cy="96" r="3.5"/>
           </svg>
         </div>
       </div>
@@ -143,6 +175,7 @@
   <footer class="footer">
     <div class="footer-inner">
       <p class="footer-copy">
+        Curated by <a href="https://github.com/juniormichieletto" target="_blank" rel="noopener noreferrer">Junior Michieletto</a>.
         Data parsed directly from <a href="./README.md" target="_blank" rel="noopener noreferrer">README.md</a>.
         Licensed under <a href="./LICENSE" target="_blank" rel="noopener noreferrer">MIT</a>.
       </p>
